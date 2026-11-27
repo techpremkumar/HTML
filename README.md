@@ -1,21 +1,44 @@
-# HTML Learning Repository
+# HTML Learning Lab
 
-A structured collection of hands-on HTML5 exercises, examples, and practice tasks. This repository documents the fundamentals of semantic markup and the building blocks used to create accessible, well-structured web pages.
+A hands-on repository for learning HTML5 through focused examples, notes, and practice exercises. The project is organized as a small learning workspace, with a responsive landing page that links to the individual lessons.
 
-## Repository overview
+## Start here
 
-The examples are organized by topic and learning progression. Start with the HTML document structure, then explore text elements, links, images, lists, tables, and CSS styling.
+Open **index.html** in a browser to explore the learning dashboard and navigate through the topics.
 
-| Area | What you'll find |
+The repository also includes **INDEX.HTML**, an individual personal-introduction exercise that demonstrates basic HTML elements and inline styling.
+
+## Topics covered
+
+| Topic | Examples |
 |---|---|
-| HTML fundamentals | Document structure, headings, paragraphs, and common tags |
+| Document fundamentals | HTML document structure, metadata, headings, and paragraphs |
 | Text and semantics | Formatting, quotations, abbreviations, subscript, and superscript |
-| Navigation and media | Links, images, paths, and browser metadata |
-| Tables | Rows, columns, captions, `rowspan`, and `colspan` |
-| CSS introduction | Inline and internal styles, colors, typography, and borders |
-| Practice | Daily exercises and task files |
+| Links and resources | Anchor elements, external links, images, and file paths |
+| Lists and tables | Ordered and unordered lists, table captions, rowspan, and colspan |
+| CSS introduction | Inline styles, internal stylesheets, colors, typography, and borders |
+| Practice exercises | Daily tasks and topic-based HTML exercises |
 
-## Getting started
+## Project structure
+
+- **index.html** — responsive learning dashboard
+- **INDEX.HTML** — personal introduction exercise
+- **assets/css/style.css** — landing page stylesheet
+- **Structure.html** — HTML document skeleton
+- **basic.html** — HTML introduction
+- **heading.html** — heading elements
+- **tags.html** — common HTML tags
+- **day3.html** — additional HTML topics and tables
+- **list.html** — list examples
+- **paths.html** — resource paths
+- **styles.html** and **internal.html** — CSS examples
+- **tasktable.html** and **task*.html** — practice exercises
+
+The remaining topic files and original exercises are kept in the repository. Some filenames reflect their original learning-task names.
+
+## Run locally
+
+No package manager, build step, or external dependency is required.
 
 1. Clone the repository:
 
@@ -23,39 +46,33 @@ The examples are organized by topic and learning progression. Start with the HTM
    git clone https://github.com/techpremkumar/HTML.git
    ```
 
-2. Open the folder in your editor.
-3. Open `INDEX.HTML` in a browser to view the personal introduction exercise.
-4. Explore the topic files and edit the examples to practice.
+2. Open the project folder in your code editor.
+3. Open **index.html** directly in a modern browser.
 
-No build tools or dependencies are required. These are standalone HTML files and can be opened directly in a modern browser.
+## Learning workflow
 
-## Suggested learning path
+1. Read the example and identify the purpose of each element.
+2. Re-create the example in your editor instead of only copying it.
+3. Change attributes and content to observe how the browser renders them.
+4. Combine concepts to build a small page of your own.
+5. Validate your markup and use semantic elements where appropriate.
 
-1. `Structure.html` and `basic.html` — understand the HTML document skeleton.
-2. `heading.html`, `tags.html`, and `textformating .html` — practice text and semantic elements.
-3. `paths.html`, `external.html`, and `list.html` — work with links, file paths, and lists.
-4. `day3.html` and `tasktable.html` — explore metadata and tables.
-5. `styles.html`, `internal.html`, `css4.html`, and related exercises — begin styling pages.
-6. Complete the daily tasks and create your own pages using semantic HTML.
+## Conventions for new examples
 
-## Conventions
+- Use lowercase, descriptive filenames.
+- Include the HTML5 doctype, a language attribute, UTF-8 character encoding, and a responsive viewport.
+- Prefer semantic HTML elements and meaningful image alt text.
+- Keep styles in a separate CSS file when an example is not specifically teaching inline or internal CSS.
+- Keep each exercise focused on a clear concept.
 
-- Keep each example focused on one concept.
-- Use lowercase, descriptive filenames for new exercises.
-- Include `<!DOCTYPE html>`, a language attribute, character encoding, and a responsive viewport in new full-page examples.
-- Prefer semantic elements and meaningful `alt` text.
-- Keep practice content separate from reusable project examples.
+## Scope
 
-## Current scope
-
-This repository is a learning/practice workspace. Some files intentionally demonstrate individual tags or early-stage markup and may not represent production-ready pages. The examples are preserved as a record of learning progress.
+This is a learning and practice repository. Some individual files intentionally demonstrate one tag or an early-stage technique, so they may not all follow production conventions. The original exercises are retained as a record of learning progress.
 
 ## Author
 
-**Premkumar V**
-
-- GitHub: [@techpremkumar](https://github.com/techpremkumar)
+**Premkumar V** · [GitHub profile](https://github.com/techpremkumar)
 
 ---
 
-Built through consistent practice of HTML fundamentals.
+*Built through consistent practice and incremental improvement.*
